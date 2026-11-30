@@ -1,0 +1,24 @@
+{
+  "named": {
+    "web-development": "/assets/cards/main-web-development.webp",
+    "ai-software": "/assets/cards/main-ai-software.webp",
+    "creative-portfolios": "/assets/cards/main-creative-portfolios.webp",
+    "healthtech": "/assets/cards/main-healthtech.webp",
+    "real-estate": "/assets/cards/main-real-estate.webp",
+    "mobile-apps": "/assets/cards/main-mobile-apps.webp",
+    "custom-software": "/assets/cards/main-custom-software.webp"
+  },
+  "pool": [
+    "/assets/cards/pin-01.webp",
+    "/assets/cards/pin-02.webp",
+    "/assets/cards/pin-03.webp",
+    "/assets/cards/pin-04.webp",
+    "/assets/cards/pin-05.webp",
+    "/assets/cards/pin-06.webp",
+    "/assets/cards/pin-07.webp",
+    "/assets/cards/pin-08.webp",
+    "/assets/cards/pin-09.webp",
+    "/assets/cards/pin-10.webp",
+    "/assets/cards/main-mobile-apps1.webp"
+  ]
+}

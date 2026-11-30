@@ -1,0 +1,48 @@
+Pins report (2026-11-30T11:33:07.785Z)
+Total pins: 17
+OK (17):
+  [OK] pin-01.webp (pool) <- https://pin.it/776MHmtcM (skipped existing (60 KB))
+  [OK] pin-02.webp (pool) <- https://pin.it/4ftMcH3Wn (skipped existing (32 KB))
+  [OK] pin-03.webp (pool) <- https://pin.it/4HcPzDjim (skipped existing (42 KB))
+  [OK] pin-04.webp (pool) <- https://pin.it/1QShaVg09 (skipped existing (25 KB))
+  [OK] pin-05.webp (pool) <- https://pin.it/7wX7kMjFh (skipped existing (56 KB))
+  [OK] main-web-development.webp (named:web-development) <- https://pin.it/62m1bZ27F (25 KB, q=82, src=https://i.pinimg.com/736x/cc/76/70/cc76703be3c07e23642dce96e11379b8.jpg)
+  [OK] main-ai-software.webp (named:ai-software) <- https://pin.it/fA2mDySyp (28 KB, q=82, src=https://i.pinimg.com/736x/80/fd/dc/80fddcdae9000b6fd4a880bc8db2516a.jpg)
+  [OK] main-creative-portfolios.webp (named:creative-portfolios) <- https://pin.it/1fmL8qAim (38 KB, q=82, src=https://i.pinimg.com/originals/30/62/98/30629835ea88c94c0c20c56b78d8f018.jpg)
+  [OK] main-healthtech.webp (named:healthtech) <- https://pin.it/6FN5W1NCK (63 KB, q=82, src=https://i.pinimg.com/originals/9f/82/b5/9f82b5a8075304166d684ed7fa56da8d.jpg)
+  [OK] main-real-estate.webp (named:real-estate) <- https://pin.it/2JtglFT4V (37 KB, q=82, src=https://i.pinimg.com/736x/c3/67/3d/c3673d8a143afe9619587f5525f49afb.jpg)
+  [OK] main-mobile-apps.webp (named:mobile-apps) <- https://pin.it/7Glk2q5ME (29 KB, q=82, src=https://i.pinimg.com/736x/b6/1a/5c/b61a5c37d04a7d9bdfc9a962dbcc147e.jpg)
+  [OK] main-custom-software.webp (named:custom-software) <- https://pin.it/6zfsvJwpN (51 KB, q=82, src=https://i.pinimg.com/originals/0d/8c/b0/0d8cb05cd862517b895edf900f526779.jpg)
+  [OK] pin-06.webp (pool) <- https://pin.it/735epQsjV (14 KB, q=82, src=https://i.pinimg.com/originals/fc/e2/0e/fce20e979ed76f1e13fd5c424b84f4a9.jpg)
+  [OK] pin-07.webp (pool) <- https://pin.it/KpgS1yXoJ (39 KB, q=82, src=https://i.pinimg.com/736x/13/d3/c0/13d3c0501226c6bba4a6188af83848ea.jpg)
+  [OK] pin-08.webp (pool) <- https://pin.it/bUmOPcpOx (65 KB, q=82, src=https://i.pinimg.com/originals/93/54/27/935427d526cac1c13c78c4a1bd9998e3.jpg)
+  [OK] pin-09.webp (pool) <- https://pin.it/163POXCUf (30 KB, q=82, src=https://i.pinimg.com/736x/67/9b/13/679b134bf972dfe156005b932ea24e9f.jpg)
+  [OK] pin-10.webp (pool) <- https://pin.it/4EO5DmcA7 (41 KB, q=82, src=https://i.pinimg.com/736x/ee/74/e3/ee74e3759b92ed0ccae7d215788f8138.jpg)
+FAILED (0):
+
+Final Mapping Table (13 Main Cards):
+  01 | web-development      | /assets/cards/main-web-development.webp (named)
+  02 | saas                 | /assets/cards/pin-01.webp (pool)
+  03 | ai-software          | /assets/cards/main-ai-software.webp (named)
+  04 | ecommerce            | /assets/cards/pin-02.webp (pool)
+  05 | ui-ux                | /assets/cards/pin-03.webp (pool)
+  06 | business-websites    | /assets/cards/pin-04.webp (pool)
+  07 | custom-software      | /assets/cards/main-custom-software.webp (named)
+  08 | mobile-apps          | /assets/cards/main-mobile-apps.webp (named)
+  09 | fintech              | /assets/cards/pin-05.webp (pool)
+  10 | healthtech           | /assets/cards/main-healthtech.webp (named)
+  11 | real-estate          | /assets/cards/main-real-estate.webp (named)
+  12 | edtech               | /assets/cards/pin-06.webp (pool)
+  13 | creative-portfolios  | /assets/cards/main-creative-portfolios.webp (named)
+
+Pool Images (10):
+  pool[0] -> /assets/cards/pin-01.webp
+  pool[1] -> /assets/cards/pin-02.webp
+  pool[2] -> /assets/cards/pin-03.webp
+  pool[3] -> /assets/cards/pin-04.webp
+  pool[4] -> /assets/cards/pin-05.webp
+  pool[5] -> /assets/cards/pin-06.webp
+  pool[6] -> /assets/cards/pin-07.webp
+  pool[7] -> /assets/cards/pin-08.webp
+  pool[8] -> /assets/cards/pin-09.webp
+  pool[9] -> /assets/cards/pin-10.webp

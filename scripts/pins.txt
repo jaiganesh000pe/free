@@ -1,0 +1,19 @@
+# Add one Pinterest pin link per line (1 to 100 lines). Lines starting with # are ignored.
+https://pin.it/776MHmtcM
+https://pin.it/4ftMcH3Wn
+https://pin.it/4HcPzDjim
+https://pin.it/1QShaVg09
+https://pin.it/7wX7kMjFh
+Web Development | https://pin.it/62m1bZ27F
+AI Software | https://pin.it/fA2mDySyp
+Creative Portfolios | https://pin.it/1fmL8qAim
+Healthcare Portals | https://pin.it/6FN5W1NCK
+Real Estate Tech | https://pin.it/2JtglFT4V
+Mobile Web Apps | https://pin.it/7Glk2q5ME
+Custom Software | https://pin.it/6zfsvJwpN
+https://pin.it/735epQsjV
+https://pin.it/KpgS1yXoJ
+https://pin.it/bUmOPcpOx
+https://pin.it/163POXCUf
+https://pin.it/4EO5DmcA7
+
