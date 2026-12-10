@@ -1,6 +1,0 @@
-{
-  "name": "WEBIFC — Spatial 3D Portfolio Gallery",
-  "description": "Immersive 3D curved gallery showcase for WEBIFC across Web Development, SaaS Applications, AI Software, E-commerce, UI/UX Design, Business Websites, and Custom Software.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
